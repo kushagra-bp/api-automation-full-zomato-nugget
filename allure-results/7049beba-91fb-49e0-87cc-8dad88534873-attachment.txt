@@ -1,0 +1,30 @@
+{
+    "success": true,
+    "response_code": 200,
+    "message": "OK",
+    "data": {
+        "merchantId": null,
+        "soundBoxChargeDtoList": [
+            {
+                "chargeId": 1648,
+                "speakerId": 1006,
+                "description": "MONTHLY_RENT",
+                "deductionMonth": "AUGUST",
+                "deductionAmount": 116.82,
+                "deductedAmount": 0.0,
+                "currentOverdueAmount": 116.82,
+                "previousOverdueAmount": 0.0
+            },
+            {
+                "chargeId": 1556,
+                "speakerId": 1006,
+                "description": "MONTHLY_RENT",
+                "deductionMonth": "MAY",
+                "deductionAmount": 7.79,
+                "deductedAmount": 7.79,
+                "currentOverdueAmount": 0.0,
+                "previousOverdueAmount": 0.0
+            }
+        ]
+    }
+}

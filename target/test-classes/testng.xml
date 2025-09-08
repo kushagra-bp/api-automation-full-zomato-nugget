@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="API Tests" verbose="1" parallel="false">
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="Speaker APIs">
+        <classes>
+            <class name="tests.ReturnChargesTest"/>
+            <!-- add other test classes here as needed -->
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,7 @@
+tests/UpdateTicketTest.class
+tests/ChargesTest.class
+tests/ReturnChargesTest.class
+tests/CurrentPlanTest.class
+tests/ReportListener.class
+tests/CreateTicketTest.class
+tests/GetTicketsTest.class
